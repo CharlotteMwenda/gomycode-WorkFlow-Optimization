@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Horizon Plans | Modern Pricing</title>
+  <!-- Google Fonts & smooth base -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="pricing-wrapper">
+    <div class="pricing-header">
+      <span class="badge-glow">choose your edge</span>
+      <h1>Flexible plans <span class="gradient-text">tailored to grow</span></h1>
+      <p>No hidden fees, cancel anytime. Unlock powerful features with Advanced & Premium tiers.</p>
+    </div>
+
+    <div class="plans-horizontal">
+      <!-- BASIC PLAN (original style enhanced) -->
+      <div class="plan-card basic">
+        <div class="card-glow"></div>
+        <div class="plan-badge">ESSENTIAL</div>
+        <div class="plan-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+        <h2 class="plan-name">Basic Plan</h2>
+        <div class="price">
+          <span class="currency">$</span><span class="amount">9.99</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li><i class="fas fa-check-circle"></i> <span>1 GB Storage</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Basic Support</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>All Core Features</span></li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> <span>Advanced Analytics</span></li>
+          <li class="disabled"><i class="fas fa-times-circle"></i> <span>Priority Support</span></li>
+        </ul>
+        <button class="trial-btn" data-plan="Basic">Start Trial <i class="fas fa-arrow-right"></i></button>
+        <div class="micro-note">No credit card required</div>
+      </div>
+
+      <!-- ADVANCED PLAN (new tier) -->
+      <div class="plan-card advanced popular">
+        <div class="popular-flag"><i class="fas fa-bolt"></i> Most Popular</div>
+        <div class="card-glow"></div>
+        <div class="plan-badge">PRO</div>
+        <div class="plan-icon"><i class="fas fa-chart-line"></i></div>
+        <h2 class="plan-name">Advanced Plan</h2>
+        <div class="price">
+          <span class="currency">$</span><span class="amount">24.99</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li><i class="fas fa-check-circle"></i> <span>50 GB Storage</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Priority Support (24/7)</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>All Core Features</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Advanced Analytics & Reports</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>API Access + Webhooks</span></li>
+        </ul>
+        <button class="trial-btn advanced-btn" data-plan="Advanced">Start Trial <i class="fas fa-arrow-right"></i></button>
+        <div class="micro-note">14-day free trial</div>
+      </div>
+
+      <!-- PREMIUM PLAN (highest tier) -->
+      <div class="plan-card premium">
+        <div class="card-glow"></div>
+        <div class="plan-badge">ULTIMATE</div>
+        <div class="plan-icon"><i class="fas fa-crown"></i></div>
+        <h2 class="plan-name">Premium Plan</h2>
+        <div class="price">
+          <span class="currency">$</span><span class="amount">49.99</span><span class="period">/month</span>
+        </div>
+        <ul class="features-list">
+          <li><i class="fas fa-check-circle"></i> <span>500 GB Storage</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Dedicated Account Manager</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>All Core Features + Custom</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Real-time AI Analytics</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>White-label Exports</span></li>
+          <li><i class="fas fa-check-circle"></i> <span>Unlimited Team Seats</span></li>
+        </ul>
+        <button class="trial-btn premium-btn" data-plan="Premium">Start Trial <i class="fas fa-arrow-right"></i></button>
+        <div class="micro-note">Priority onboarding</div>
+      </div>
+    </div>
+
+    <!-- subtle comparison footnote -->
+    <div class="footnote">
+      <span><i class="fas fa-laptop-code"></i> All plans include SSL, automatic backups & 99.9% uptime SLA</span>
+    </div>
+  </div>
+
+  <!-- interactive toast container -->
+  <div id="toast-message" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
